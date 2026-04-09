@@ -1,393 +1,224 @@
-<!-- PROFILE README for joseailtonjr-qa -->
+<!-- ═══════════════════════════════════════════════════════════════════
+     PROFILE README — José Ailton Jr | Quality Engineer
+     ═══════════════════════════════════════════════════════════════════ -->
 
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1200&color=F59E0B&center=true&vCenter=true&width=1000&lines=Engenharia+de+Qualidade;Engenharia+de+Software+com+IA+Aplicada;Arquitetura+de+Automa%C3%A7%C3%A3o+%7C+CI%2FCD+%7C+Governan%C3%A7a"
-    alt="Typing headline"
-  />
-</p>
+<div align="center">
 
-<h1 align="center">José Ailton Jr</h1>
+<!-- HERO BANNER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:7C3AED,100:F59E0B&height=220&section=header&text=Jos%C3%A9%20Ailton%20Jr&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=Quality%20Engineer%20%E2%80%A2%20Test%20Automation%20Architect%20%E2%80%A2%20Applied%20AI&descSize=16&descAlignY=55&animation=fadeIn" />
 
-<p align="center">
-  <strong>
-    Engenharia de Qualidade • Engenharia de Software com IA Aplicada •
-    Arquitetura de Automação
-  </strong>
-</p>
+<!-- TYPING ANIMATION -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1200&color=F59E0B&center=true&vCenter=true&repeat=true&width=650&lines=%F0%9F%94%8D+Encontrou+um+bug%3F+Eu+encontro+antes.;%F0%9F%9B%A1%EF%B8%8F+Qualidade+n%C3%A3o+%C3%A9+fase%2C+%C3%A9+cultura.;%F0%9F%A7%AA+Automatizo+testes%2C+elimino+riscos.;%F0%9F%8E%AF+Cobertura+de+testes+%3D+confian%C3%A7a+na+entrega.;%F0%9F%90%9B+Ca%C3%A7ador+de+bugs+em+produ%C3%A7%C3%A3o%3F+Nunca+mais." alt="Typing SVG" />
 
-<p align="center">
-  Profissional de Qualidade de Software com foco em
-  <strong>arquitetura de automação de testes</strong>,
-  <strong>qualidade guiada por risco</strong>,
-  <strong>governança em CI/CD</strong> e
-  <strong>liderança de qualidade em escala</strong>.
-</p>
+<br/>
 
-<p align="center">
-  Pós-graduado em <strong>Engenharia da Qualidade de Software</strong>
-  e atualmente em pós-graduação em
-  <strong>Engenharia de Software com IA Aplicada</strong>.
-</p>
+<!-- CONTACT BADGES -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ailtonaraujojr/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jose.junior@terceiros.montebravo.com.br)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/imjafajr_/)
+[![Repositórios](https://img.shields.io/badge/Projetos-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joseailtonjr-qa?tab=repositories)
+[![Site](https://img.shields.io/badge/Site_Pessoal-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](#)
+
+<br/>
+
+![São Paulo](https://img.shields.io/badge/📍_São_Paulo,_Brasil-2563EB?style=flat-square)
+![Foco](https://img.shields.io/badge/🎯_Quality_Engineering-0F766E?style=flat-square)
+![Jornada](https://img.shields.io/badge/🤖_Applied_AI-F59E0B?style=flat-square)
+
+</div>
 
 ---
 
-<h3 align="center">Conecte-se comigo</h3>
+<!-- QA / BUG HUNTER BANNER -->
+<div align="center">
+  <img width="600" src="https://media.giphy.com/media/aHiv481xki1WdhQonS/giphy.gif" alt="Coding & Software Quality" />
+</div>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ailtonaraujojr/">
-    <img
-      src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
-      alt="LinkedIn"
-    />
-  </a>
-  <a href="mailto:SEU_EMAIL_AQUI">
-    <img
-      src="https://img.shields.io/badge/E--mail-Entrar%20em%20Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white"
-      alt="Email"
-    />
-  </a>
-  <a href="https://github.com/joseailtonjr-qa?tab=repositories">
-    <img
-      src="https://img.shields.io/badge/Projetos-Ver%20Reposit%C3%B3rios-181717?style=for-the-badge&logo=github&logoColor=white"
-      alt="Projetos"
-    />
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/Localiza%C3%A7%C3%A3o-S%C3%A3o%20Paulo%2C%20Brasil-2563EB?style=for-the-badge"
-    alt="Localização"
-  />
-  <img
-    src="https://img.shields.io/badge/Foco-Quality%20Engineering-0F766E?style=for-the-badge"
-    alt="Foco"
-  />
-</p>
+> *"Qualidade não é apenas executar testes — é criar estrutura, clareza,*
+> *previsibilidade e confiança para que produtos evoluam com segurança."*
 
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/Especialidade-Arquitetura%20de%20Automa%C3%A7%C3%A3o-7C3AED?style=for-the-badge"
-    alt="Especialidade"
-  />
-  <img
-    src="https://img.shields.io/badge/Atua%C3%A7%C3%A3o-CI%2FCD%20%26%20Governan%C3%A7a-DC2626?style=for-the-badge"
-    alt="Atuação"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/Jornada-IA%20Aplicada-F59E0B?style=for-the-badge"
-    alt="Jornada"
-  />
-</p>
+</div>
 
 ---
 
-## Sobre mim
+## 🧭 &nbsp;Sobre
 
-Qualidade não é apenas executar testes.
 
-É criar **estrutura**, **clareza**, **previsibilidade**
-e **confiança** para que produtos evoluam com segurança.
+<img align="right" width="200" src="https://media.giphy.com/media/juua9i2c2fA0AIp2iq/giphy.gif" alt="QA Testing" />
 
-Atuo na interseção entre **Quality Engineering**,
-**automação de testes**, **estratégia de qualidade**,
-**governança** e **excelência em entrega**.
+Atuo na interseção entre **Quality Engineering**, **automação de testes**, **estratégia de qualidade**, **governança** e **excelência em entrega**.
 
-Meu foco está em construir práticas sustentáveis que elevem
-a maturidade do time, aumentem a rastreabilidade,
-apoiem a tomada de decisão baseada em risco
-e fortaleçam a confiança no ciclo de desenvolvimento.
+Meu foco está em construir práticas sustentáveis que elevem a maturidade do time, aumentem a rastreabilidade, apoiem a tomada de decisão baseada em risco e fortaleçam a confiança no ciclo de desenvolvimento.
 
-Tenho experiência prática com **automação UI e API**,
-especialmente com **Python, Playwright, Pytest, BDD/Gherkin,
-evidências de execução, relatórios técnicos
-e integração com pipelines CI/CD**.
+Experiência prática com **automação UI e API** — especialmente com **Python, Playwright, Pytest, BDD/Gherkin**, evidências de execução, relatórios técnicos e integração com **pipelines CI/CD**.
 
-Minha trajetória combina **visão técnica**
-e **visão estratégica**, conectando
-**engenharia, qualidade, liderança**
-e a evolução para
-**Engenharia de Software com IA Aplicada**.
+Minha trajetória combina **visão técnica** e **visão estratégica**, conectando engenharia, qualidade, liderança e a evolução para **Engenharia de Software com IA Aplicada**.
+
+<br clear="both"/>
 
 ---
 
-## Destaque
+## 🎯 &nbsp;Áreas de Atuação
 
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/Engenharia%20de%20Qualidade-Estrat%C3%A9gia%20%26%20Execu%C3%A7%C3%A3o-111827?style=for-the-badge"
-    alt="Engenharia de Qualidade"
-  />
-  <img
-    src="https://img.shields.io/badge/Automa%C3%A7%C3%A3o-Arquitetura-1D4ED8?style=for-the-badge"
-    alt="Arquitetura de Automação"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/Qualidade-Guiada%20por%20Risco-7C2D12?style=for-the-badge"
-    alt="Qualidade Guiada por Risco"
-  />
-  <img
-    src="https://img.shields.io/badge/Lideran%C3%A7a-Qualidade%20em%20Escala-047857?style=for-the-badge"
-    alt="Liderança"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/IA%20Aplicada-Jornada%20Atual-F59E0B?style=for-the-badge"
-    alt="IA Aplicada"
-  />
-</p>
-
-- **Engenharia de Qualidade & Governança** — definição de estratégia,
-  critérios de qualidade, rastreabilidade, visibilidade de risco
-  e disciplina de entrega
-
-- **Arquitetura de Automação** — automação UI e API com foco em
-  escalabilidade, manutenção, evidências e integração contínua
-
-- **Qualidade Guiada por Risco** — priorização inteligente,
-  foco em criticidade e suporte à decisão
-
-- **Liderança & Estruturação** — evolução de práticas,
-  apoio a times e fortalecimento da cultura de qualidade
-
-- **Evolução para IA Aplicada** — ampliação da base de engenharia
-  para o contexto atual de software e automação inteligente
+| | Pilar | Descrição |
+|:---:|:------|:----------|
+| 🏗️ | **Engenharia de Qualidade** | Estratégia, critérios de qualidade, rastreabilidade e governança |
+| ⚙️ | **Arquitetura de Automação** | Automação UI/API escalável com evidências e integração contínua |
+| 📊 | **Qualidade Guiada por Risco** | Priorização inteligente, foco em criticidade e suporte à decisão |
+| 👥 | **Liderança & Estruturação** | Evolução de práticas e fortalecimento da cultura de qualidade |
+| 🤖 | **IA Aplicada** | Engenharia de software no contexto de automação inteligente |
 
 ---
 
-## Idiomas
+## 🛠️ &nbsp;Stack Técnica
 
-- **Português** — Nativo
-- **Inglês** — Intermediário / uso profissional
-- **Espanhol** — Básico
+<div align="center">
 
----
+#### 🧪 Automação & Desenvolvimento
 
-## Stack & Atuação
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![BDD / Gherkin](https://img.shields.io/badge/BDD%20%2F%20Gherkin-16A34A?style=flat-square)
+![API Testing](https://img.shields.io/badge/API%20Testing-FF6B35?style=flat-square)
+![Bruno](https://img.shields.io/badge/Bruno%20API-0F172A?style=flat-square)
 
-### Engenharia de Qualidade
+#### 🚀 CI/CD & Entrega
 
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/Quality%20Engineering-121212?style=for-the-badge"
-    alt="Quality Engineering"
-  />
-  <img
-    src="https://img.shields.io/badge/Qualidade%20Guiada%20por%20Risco-8B5CF6?style=for-the-badge"
-    alt="Qualidade Guiada por Risco"
-  />
-</p>
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
+![Quality Gates](https://img.shields.io/badge/Quality%20Gates-334155?style=flat-square)
 
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/BDD%20%2F%20Gherkin-16A34A?style=for-the-badge"
-    alt="BDD e Gherkin"
-  />
-  <img
-    src="https://img.shields.io/badge/Estrat%C3%A9gia%20de%20Testes-2563EB?style=for-the-badge"
-    alt="Estratégia de Testes"
-  />
-</p>
+#### 📋 Evidências & Relatórios
 
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/Governan%C3%A7a%20de%20Qualidade-DC2626?style=for-the-badge"
-    alt="Governança de Qualidade"
-  />
-</p>
+![Allure](https://img.shields.io/badge/Allure-8A2BE2?style=flat-square)
+![JUnit](https://img.shields.io/badge/JUnit%20Reports-0EA5E9?style=flat-square)
+![ReportLab](https://img.shields.io/badge/ReportLab%20PDF-DC2626?style=flat-square)
+![Trace & Video](https://img.shields.io/badge/Trace%20%26%20Video-111827?style=flat-square)
 
-### Automação & Desenvolvimento
+#### 📐 Processos & Gestão
 
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"
-    alt="Python"
-  />
-  <img
-    src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white"
-    alt="Pytest"
-  />
-  <img
-    src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"
-    alt="Playwright"
-  />
-</p>
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Xray](https://img.shields.io/badge/Xray-1F2937?style=flat-square)
+![Agile](https://img.shields.io/badge/Agile-0F766E?style=flat-square)
+![ISO 25010](https://img.shields.io/badge/ISO%2025010-7C3AED?style=flat-square)
+![LGPD](https://img.shields.io/badge/LGPD--Aware-B91C1C?style=flat-square)
 
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/Testes%20de%20API-FF6B35?style=for-the-badge"
-    alt="Testes de API"
-  />
-  <img
-    src="https://img.shields.io/badge/Bruno%20API-0F172A?style=for-the-badge"
-    alt="Bruno API"
-  />
-</p>
-
-### CI/CD, Entrega & Observabilidade
-
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"
-    alt="GitHub Actions"
-  />
-  <img
-    src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white"
-    alt="Jenkins"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/GitLab%20CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white"
-    alt="GitLab CI"
-  />
-  <img
-    src="https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white"
-    alt="Azure DevOps"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/Quality%20Gates-334155?style=for-the-badge"
-    alt="Quality Gates"
-  />
-</p>
-
-### Evidências, Relatórios & Visibilidade
-
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/Allure-8A2BE2?style=for-the-badge"
-    alt="Allure"
-  />
-  <img
-    src="https://img.shields.io/badge/JUnit%20Reports-0EA5E9?style=for-the-badge"
-    alt="JUnit Reports"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/JSON%20Reports-F97316?style=for-the-badge"
-    alt="JSON Reports"
-  />
-  <img
-    src="https://img.shields.io/badge/Trace%20%26%20Video-111827?style=for-the-badge"
-    alt="Trace e Video"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/ReportLab-PDF%20Executivo-DC2626?style=for-the-badge"
-    alt="ReportLab"
-  />
-</p>
-
-### Processos, Gestão & Governança
-
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"
-    alt="Jira"
-  />
-  <img
-    src="https://img.shields.io/badge/Xray-1F2937?style=for-the-badge"
-    alt="Xray"
-  />
-  <img
-    src="https://img.shields.io/badge/Agile-0F766E?style=for-the-badge"
-    alt="Agile"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/ISO%2025010-7C3AED?style=for-the-badge"
-    alt="ISO 25010"
-  />
-  <img
-    src="https://img.shields.io/badge/LGPD-Aware-B91C1C?style=for-the-badge"
-    alt="LGPD"
-  />
-</p>
-
-### Jornada Atual
-
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/P%C3%B3s%20em-IA%20Aplicada-F59E0B?style=for-the-badge"
-    alt="Pós em IA Aplicada"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/P%C3%B3s%20conclu%C3%ADda-Engenharia%20da%20Qualidade%20de%20Software-047857?style=for-the-badge"
-    alt="Pós concluída"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://img.shields.io/badge/Certifica%C3%A7%C3%A3o%20alvo-AWS%20AI%20Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"
-    alt="AWS AI Practitioner"
-  />
-</p>
+</div>
 
 ---
 
-## Foco Atual
+## 🎓 &nbsp;Formação & Certificações
 
-- Estruturar arquiteturas de automação escaláveis
-- Fortalecer práticas de qualidade em pipelines de entrega
-- Aumentar a rastreabilidade entre critérios, cenários e evidências
-- Aplicar qualidade guiada por risco em decisões reais de produto
-- Evoluir a interseção entre qualidade, engenharia e IA aplicada
-
----
-
-## GitHub Stats
-
-<p align="center">
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api?username=joseailtonjr-qa&show_icons=true&theme=tokyonight&hide_border=true"
-    alt="GitHub stats"
-  />
-  <img
-    height="170"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=joseailtonjr-qa&layout=compact&theme=tokyonight&hide_border=true"
-    alt="Top languages"
-  />
-</p>
+| Status | Descrição |
+|:------:|:----------|
+| ✅ | Pós-graduação em **Engenharia da Qualidade de Software** |
+| 📚 | Pós-graduação em **Engenharia de Software com IA Aplicada** *(em andamento)* |
+| 🎯 | Certificação alvo: **AWS AI Practitioner** |
 
 ---
 
-## Contato
+## 🌐 &nbsp;Idiomas
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ailtonaraujojr/">
-    <img
-      src="https://img.shields.io/badge/LinkedIn-Jos%C3%A9%20Ailton%20Jr-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
-      alt="LinkedIn"
-    />
-  </a>
-  <a href="mailto:SEU_EMAIL_AQUI">
-    <img
-      src="https://img.shields.io/badge/E--mail-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white"
-      alt="Email"
-    />
-  </a>
-</p>
+| Idioma | Nível |
+|:-------|:------|
+| <img src="https://flagcdn.com/24x18/br.png" alt="BR" /> Português | Nativo |
+| <img src="https://flagcdn.com/24x18/us.png" alt="US" /> Inglês | Intermediário / uso profissional |
+| <img src="https://flagcdn.com/24x18/es.png" alt="ES" /> Espanhol | Básico |
+
+---
+
+## 🔍 &nbsp;Foco Atual
+
+<div align="center">
+  <img width="400" src="https://media.giphy.com/media/l0K4n42JVSqqUvAQg/giphy.gif" alt="Quality Assurance" />
+</div>
+
+- 🏗️ Estruturar arquiteturas de automação escaláveis
+- 🔄 Fortalecer práticas de qualidade em pipelines de entrega
+- 🔗 Aumentar a rastreabilidade entre critérios, cenários e evidências
+- 📊 Aplicar qualidade guiada por risco em decisões reais de produto
+- 🤖 Evoluir a interseção entre qualidade, engenharia e IA aplicada
+
+---
+
+## 📈 &nbsp;GitHub Stats
+
+<!--
+  ⚠️ Os cards "GitHub Stats" e "Top Languages" usam github-readme-stats.vercel.app
+  que tem rate limit pesado na instância pública e frequentemente quebra.
+  
+  SOLUÇÃO DEFINITIVA (grátis):
+  1. Fork https://github.com/anuraghazra/github-readme-stats
+  2. Deploy no Vercel (conecte seu GitHub, clique Deploy)
+  3. Troque as URLs abaixo de "github-readme-stats.vercel.app" 
+     para "SEU-DEPLOY.vercel.app"
+  
+  Enquanto isso, mantemos apenas o Streak que usa outro serviço mais estável.
+-->
+
+<div align="center">
+
+<a href="https://github.com/joseailtonjr-qa">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=joseailtonjr-qa&theme=tokyonight&hide_border=true&background=00000000" alt="GitHub Streak" />
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/joseailtonjr-qa">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=joseailtonjr-qa&theme=tokyonight" alt="Profile Details" />
+</a>
+
+<br/><br/>
+
+<!--
+  ⚠️ CARDS DE TOP LANGUAGES COMENTADOS
+  Motivo: os repositórios com código ainda estão privados, então os serviços
+  externos (que só leem repos públicos via API do GitHub) não conseguem
+  gerar os dados de linguagens. Descomentar quando houver repos públicos
+  com código-fonte.
+-->
+<!--
+<a href="https://github.com/joseailtonjr-qa">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=joseailtonjr-qa&theme=tokyonight" alt="Top Languages by Repo" />
+</a>
+&nbsp;
+<a href="https://github.com/joseailtonjr-qa">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=joseailtonjr-qa&theme=tokyonight" alt="Top Languages by Commit" />
+</a>
+-->
+
+</div>
+
+---
+
+<!-- SNAKE ANIMATION -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
+    <img alt="Snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
+
+---
+
+<!-- FOOTER -->
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F59E0B,50:7C3AED,100:0F172A&height=120&section=footer" />
+
+**Obrigado pela visita!** 🤝
+
+*Vamos conversar sobre qualidade, automação e engenharia de software.*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ailtonaraujojr/)
+[![Email](https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jose.junior@terceiros.montebravo.com.br)
+
+<img src="https://komarev.com/ghpvc/?username=joseailtonjr-qa&color=7C3AED&style=flat-square&label=Visitantes" alt="Profile views" />
+
+</div>
