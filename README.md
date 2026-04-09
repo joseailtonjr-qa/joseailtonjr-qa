@@ -115,7 +115,7 @@ e a evolução para
 
 ---
 
-<p align="center"><strong>Destaques</strong></p>
+## Destaque
 
 <p align="center">
   <img
