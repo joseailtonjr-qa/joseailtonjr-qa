@@ -115,7 +115,7 @@ e a evolução para
 
 ---
 
-<h2 align="center">Destaques</h2>
+##Destaques
 
 <p align="center">
   <img
