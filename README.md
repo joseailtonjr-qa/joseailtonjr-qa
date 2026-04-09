@@ -115,7 +115,7 @@ e a evolução para
 
 ---
 
-##Destaques
+<p align="center"><strong>Destaques</strong></p>
 
 <p align="center">
   <img
@@ -146,17 +146,21 @@ e a evolução para
   />
 </p>
 
-<div align="center">
+- **Engenharia de Qualidade & Governança** — definição de estratégia,
+  critérios de qualidade, rastreabilidade, visibilidade de risco
+  e disciplina de entrega
 
-| |
-|---|
-| **Engenharia de Qualidade & Governança** — definição de estratégia, critérios de qualidade, rastreabilidade, visibilidade de risco e disciplina de entrega |
-| **Arquitetura de Automação** — automação UI e API com foco em escalabilidade, manutenção, evidências e integração contínua |
-| **Qualidade Guiada por Risco** — priorização inteligente, foco em criticidade e suporte à decisão |
-| **Liderança & Estruturação** — evolução de práticas, apoio a times e fortalecimento da cultura de qualidade |
-| **Evolução para IA Aplicada** — ampliação da base de engenharia para o contexto atual de software e automação inteligente |
+- **Arquitetura de Automação** — automação UI e API com foco em
+  escalabilidade, manutenção, evidências e integração contínua
 
-</div>
+- **Qualidade Guiada por Risco** — priorização inteligente,
+  foco em criticidade e suporte à decisão
+
+- **Liderança & Estruturação** — evolução de práticas,
+  apoio a times e fortalecimento da cultura de qualidade
+
+- **Evolução para IA Aplicada** — ampliação da base de engenharia
+  para o contexto atual de software e automação inteligente
 
 ---
 
