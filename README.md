@@ -41,7 +41,7 @@
       alt="LinkedIn"
     />
   </a>
-  <a href="mailto:jose.junior@terceiros.montebravo.com.br">
+  <a href="mailto:SEU_EMAIL_AQUI">
     <img
       src="https://img.shields.io/badge/E--mail-Entrar%20em%20Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white"
       alt="Email"
@@ -115,9 +115,9 @@ e a evolução para
 
 ---
 
-## Destaques
+<h2 align="center">Destaques</h2>
 
-<p align="left">
+<p align="center">
   <img
     src="https://img.shields.io/badge/Engenharia%20de%20Qualidade-Estrat%C3%A9gia%20%26%20Execu%C3%A7%C3%A3o-111827?style=for-the-badge"
     alt="Engenharia de Qualidade"
@@ -128,7 +128,7 @@ e a evolução para
   />
 </p>
 
-<p align="left">
+<p align="center">
   <img
     src="https://img.shields.io/badge/Qualidade-Guiada%20por%20Risco-7C2D12?style=for-the-badge"
     alt="Qualidade Guiada por Risco"
@@ -139,30 +139,24 @@ e a evolução para
   />
 </p>
 
-<p align="left">
+<p align="center">
   <img
     src="https://img.shields.io/badge/IA%20Aplicada-Jornada%20Atual-F59E0B?style=for-the-badge"
     alt="IA Aplicada"
   />
 </p>
 
-- **Engenharia de Qualidade & Governança** — definição de estratégia,
-  critérios de qualidade, rastreabilidade,
-  visibilidade de risco e disciplina de entrega
+<div align="center">
 
-- **Arquitetura de Automação** — automação UI e API
-  com foco em escalabilidade, manutenção,
-  evidências e integração contínua
+| |
+|---|
+| **Engenharia de Qualidade & Governança** — definição de estratégia, critérios de qualidade, rastreabilidade, visibilidade de risco e disciplina de entrega |
+| **Arquitetura de Automação** — automação UI e API com foco em escalabilidade, manutenção, evidências e integração contínua |
+| **Qualidade Guiada por Risco** — priorização inteligente, foco em criticidade e suporte à decisão |
+| **Liderança & Estruturação** — evolução de práticas, apoio a times e fortalecimento da cultura de qualidade |
+| **Evolução para IA Aplicada** — ampliação da base de engenharia para o contexto atual de software e automação inteligente |
 
-- **Qualidade Guiada por Risco** — priorização inteligente,
-  foco em criticidade e suporte à decisão
-
-- **Liderança & Estruturação** — evolução de práticas,
-  apoio a times e fortalecimento da cultura de qualidade
-
-- **Evolução para IA Aplicada** — ampliação da base
-  de engenharia para o contexto atual
-  de software e automação inteligente
+</div>
 
 ---
 
@@ -178,7 +172,7 @@ e a evolução para
 
 ### Engenharia de Qualidade
 
-<p>
+<p align="center">
   <img
     src="https://img.shields.io/badge/Quality%20Engineering-121212?style=for-the-badge"
     alt="Quality Engineering"
@@ -189,7 +183,7 @@ e a evolução para
   />
 </p>
 
-<p>
+<p align="center">
   <img
     src="https://img.shields.io/badge/BDD%20%2F%20Gherkin-16A34A?style=for-the-badge"
     alt="BDD e Gherkin"
@@ -200,7 +194,7 @@ e a evolução para
   />
 </p>
 
-<p>
+<p align="center">
   <img
     src="https://img.shields.io/badge/Governan%C3%A7a%20de%20Qualidade-DC2626?style=for-the-badge"
     alt="Governança de Qualidade"
@@ -209,7 +203,7 @@ e a evolução para
 
 ### Automação & Desenvolvimento
 
-<p>
+<p align="center">
   <img
     src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"
     alt="Python"
@@ -224,7 +218,7 @@ e a evolução para
   />
 </p>
 
-<p>
+<p align="center">
   <img
     src="https://img.shields.io/badge/Testes%20de%20API-FF6B35?style=for-the-badge"
     alt="Testes de API"
@@ -237,7 +231,7 @@ e a evolução para
 
 ### CI/CD, Entrega & Observabilidade
 
-<p>
+<p align="center">
   <img
     src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"
     alt="GitHub Actions"
@@ -248,7 +242,7 @@ e a evolução para
   />
 </p>
 
-<p>
+<p align="center">
   <img
     src="https://img.shields.io/badge/GitLab%20CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white"
     alt="GitLab CI"
@@ -259,7 +253,7 @@ e a evolução para
   />
 </p>
 
-<p>
+<p align="center">
   <img
     src="https://img.shields.io/badge/Quality%20Gates-334155?style=for-the-badge"
     alt="Quality Gates"
@@ -268,7 +262,7 @@ e a evolução para
 
 ### Evidências, Relatórios & Visibilidade
 
-<p>
+<p align="center">
   <img
     src="https://img.shields.io/badge/Allure-8A2BE2?style=for-the-badge"
     alt="Allure"
@@ -279,7 +273,7 @@ e a evolução para
   />
 </p>
 
-<p>
+<p align="center">
   <img
     src="https://img.shields.io/badge/JSON%20Reports-F97316?style=for-the-badge"
     alt="JSON Reports"
@@ -290,7 +284,7 @@ e a evolução para
   />
 </p>
 
-<p>
+<p align="center">
   <img
     src="https://img.shields.io/badge/ReportLab-PDF%20Executivo-DC2626?style=for-the-badge"
     alt="ReportLab"
@@ -299,7 +293,7 @@ e a evolução para
 
 ### Processos, Gestão & Governança
 
-<p>
+<p align="center">
   <img
     src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"
     alt="Jira"
@@ -314,7 +308,7 @@ e a evolução para
   />
 </p>
 
-<p>
+<p align="center">
   <img
     src="https://img.shields.io/badge/ISO%2025010-7C3AED?style=for-the-badge"
     alt="ISO 25010"
@@ -327,21 +321,21 @@ e a evolução para
 
 ### Jornada Atual
 
-<p>
+<p align="center">
   <img
     src="https://img.shields.io/badge/P%C3%B3s%20em-IA%20Aplicada-F59E0B?style=for-the-badge"
     alt="Pós em IA Aplicada"
   />
 </p>
 
-<p>
+<p align="center">
   <img
     src="https://img.shields.io/badge/P%C3%B3s%20conclu%C3%ADda-Engenharia%20da%20Qualidade%20de%20Software-047857?style=for-the-badge"
     alt="Pós concluída"
   />
 </p>
 
-<p>
+<p align="center">
   <img
     src="https://img.shields.io/badge/Certifica%C3%A7%C3%A3o%20alvo-AWS%20AI%20Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"
     alt="AWS AI Practitioner"
@@ -386,7 +380,7 @@ e a evolução para
       alt="LinkedIn"
     />
   </a>
-  <a href="mailto:jose.junior@terceiros.montebravo.com.br">
+  <a href="mailto:SEU_EMAIL_AQUI">
     <img
       src="https://img.shields.io/badge/E--mail-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white"
       alt="Email"
