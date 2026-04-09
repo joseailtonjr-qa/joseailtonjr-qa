@@ -5,7 +5,7 @@
 <div align="center">
 
 <!-- HERO BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:7C3AED,100:F59E0B&height=220&section=header&text=Jos%C3%A9%20Ailton%20Jr&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=Quality%20Engineer%20%E2%80%A2%20Test%20Automation%20Architect%20%E2%80%A2%20Applied%20AI&descSize=16&descAlignY=55&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:242424,50:57479C,100:242424&height=220&section=header&text=Jos%C3%A9%20Ailton%20Jr&fontSize=42&fontColor=FFFFFF&fontAlignY=35&desc=Quality%20Engineer%20%E2%80%A2%20Test%20Automation%20Architect%20%E2%80%A2%20Applied%20AI&descSize=16&descAlignY=55&animation=fadeIn" />
 
 <!-- TYPING ANIMATION -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1200&color=F59E0B&center=true&vCenter=true&repeat=true&width=650&lines=%F0%9F%94%8D+Encontrou+um+bug%3F+Eu+encontro+antes.;%F0%9F%9B%A1%EF%B8%8F+Qualidade+n%C3%A3o+%C3%A9+fase%2C+%C3%A9+cultura.;%F0%9F%A7%AA+Automatizo+testes%2C+elimino+riscos.;%F0%9F%8E%AF+Cobertura+de+testes+%3D+confian%C3%A7a+na+entrega.;%F0%9F%90%9B+Ca%C3%A7ador+de+bugs+em+produ%C3%A7%C3%A3o%3F+Nunca+mais." alt="Typing SVG" />
@@ -17,7 +17,7 @@
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jose.junior@terceiros.montebravo.com.br)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/imjafajr_/)
 [![Repositórios](https://img.shields.io/badge/Projetos-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joseailtonjr-qa?tab=repositories)
-[![Site](https://img.shields.io/badge/Site_Pessoal-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](#)
+[![Site](https://img.shields.io/badge/Site_Pessoal-57479C?style=for-the-badge&logo=googlechrome&logoColor=white)](#)
 
 <br/>
 
@@ -210,7 +210,7 @@ Minha trajetória combina **visão técnica** e **visão estratégica**, conecta
 <!-- FOOTER -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F59E0B,50:7C3AED,100:0F172A&height=120&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:242424,50:57479C,100:242424&height=120&section=footer" />
 
 **Obrigado pela visita!** 🤝
 
@@ -219,6 +219,6 @@ Minha trajetória combina **visão técnica** e **visão estratégica**, conecta
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ailtonaraujojr/)
 [![Email](https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jose.junior@terceiros.montebravo.com.br)
 
-<img src="https://komarev.com/ghpvc/?username=joseailtonjr-qa&color=7C3AED&style=flat-square&label=Visitantes" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=joseailtonjr-qa&color=57479C&style=flat-square&label=Visitantes" alt="Profile views" />
 
 </div>
