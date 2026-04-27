@@ -46,7 +46,7 @@
 ## 🧭 &nbsp;Sobre
 
 
-<img align="right" width="200" src="https://media.giphy.com/media/juua9i2c2fA0AIp2iq/giphy.gif" alt="QA Testing" />
+<img align="right" width="180" src="assets/bug-hunter-sobre.png" alt="Bug Hunter" />
 
 Profissional de tecnologia com experiência desde 2012 e atuação em **Qualidade de Software desde 2014**.
 
@@ -116,11 +116,22 @@ Minha trajetória combina **visão técnica** e **visão estratégica**, conecta
 
 ## 🎓 &nbsp;Formação & Certificações
 
+<table>
+<tr>
+<td>
+
 | Status | Descrição |
 |:------:|:----------|
 | ✅ | Pós-graduação em **Engenharia da Qualidade de Software** |
 | 📚 | Pós-graduação em **Engenharia de Software com IA Aplicada** *(em andamento)* |
 | 🎯 | Certificação alvo: **AWS AI Practitioner** |
+
+</td>
+<td>
+<img width="200" src="assets/bug-hunter-formacao.png" alt="Bug com Lupa" />
+</td>
+</tr>
+</table>
 
 ---
 
@@ -137,7 +148,7 @@ Minha trajetória combina **visão técnica** e **visão estratégica**, conecta
 ## 🔍 &nbsp;Foco Atual
 
 <div align="center">
-  <img width="400" src="https://media.giphy.com/media/l0K4n42JVSqqUvAQg/giphy.gif" alt="Quality Assurance" />
+  <img width="350" src="assets/bug-hunter-foco.png" alt="Bug Hunter" />
 </div>
 
 - 🏗️ Estruturar arquiteturas de automação escaláveis
