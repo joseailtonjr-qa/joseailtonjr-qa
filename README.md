@@ -13,7 +13,7 @@
 <br/>
 
 <!-- CONTACT BADGES -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ailtonaraujojr/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jafajr/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jose.junior@terceiros.montebravo.com.br)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/imjafajr_/)
 [![Repositórios](https://img.shields.io/badge/Projetos-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joseailtonjr-qa?tab=repositories)
@@ -229,7 +229,7 @@ Minha trajetória combina **visão técnica** e **visão estratégica**, conecta
 
 *Vamos conversar sobre qualidade, automação e engenharia de software.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ailtonaraujojr/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jafajr/)
 [![Email](https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jose.junior@terceiros.montebravo.com.br)
 
 <img src="https://komarev.com/ghpvc/?username=joseailtonjr-qa&color=57479C&style=flat-square&label=Visitantes" alt="Profile views" />
